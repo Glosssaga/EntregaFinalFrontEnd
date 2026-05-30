@@ -1,0 +1,5 @@
+/* ═══ Historial ═══ */
+.history-page { padding: 2rem 0; min-height: calc(100vh - 200px); }
+.history-container { max-width: 900px; margin: 0 auto; padding: 0 2rem; }
+.history-container h1 { font-size: 1.75rem; font-weight: 700; color: var(--primary); margin-bottom: 0.25rem; }
+.history-subtitle { color: var(--text-light); margin-bottom: 2rem; }

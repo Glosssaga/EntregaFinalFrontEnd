@@ -1,0 +1,20 @@
+/* ═══ Rastreo ═══ */
+.tracking-page { padding: 3rem 0; min-height: calc(100vh - 200px); }
+.tracking-container { max-width: 650px; margin: 0 auto; padding: 0 2rem; }
+.tracking-header { text-align: center; margin-bottom: 2rem; }
+.tracking-header h1 { font-size: 2rem; font-weight: 700; color: var(--primary); margin-bottom: 0.5rem; }
+.tracking-header p { color: var(--text-light); font-size: 1.05rem; }
+.tracking-search { display: flex; gap: 0.75rem; margin-bottom: 2rem; }
+.tracking-input { flex: 1; font-size: 1rem; padding: 0.9rem 1.25rem; }
+.tracking-result { padding: 2rem; }
+.tracking-result-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-light); }
+.tracking-result-header h2 { font-size: 1.25rem; font-weight: 700; color: var(--primary); }
+.tracking-details { display: grid; gap: 1rem; }
+.tracking-detail { display: flex; justify-content: space-between; padding: 0.5rem 0; }
+.detail-label { font-size: 0.875rem; color: var(--text-light); font-weight: 500; }
+.detail-value { font-size: 0.95rem; font-weight: 600; color: var(--text); }
+
+@media (max-width: 768px) {
+  .tracking-search { flex-direction: column; }
+  .tracking-container { padding: 0 1rem; }
+}
